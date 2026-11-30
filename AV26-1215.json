@@ -1,0 +1,16 @@
+{
+    "id": "control-systems-abb-security-advisory-av26-1215",
+    "title": "[Control systems] ABB security advisory (AV26-1215)",
+    "public_time": "2026-11-30T15:07:51Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-abb-security-advisory-av26-1215",
+    "advisory_id": "AV26-1215",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "KNXnet/IP Interface IPS/S3.1.1\n\tPrior to or equal to 1.0.494",
+        "Prior to or equal to 1.0.494"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
