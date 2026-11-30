@@ -1,0 +1,20 @@
+{
+    "id": "dell-security-advisory-av26-1213",
+    "title": "Dell security advisory (AV26-1213)",
+    "public_time": "2026-11-30T14:18:03Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1213",
+    "advisory_id": "AV26-1213",
+    "type": "advisory",
+    "description": "As of November 30, 2026, Dell is affected by vulnerabilities in the following products:",
+    "products": [
+        "Enterprise Sonic Distribution\n\tPrior to 4.6.1",
+        "Prior to 4.6.1",
+        "Secure Connect Gateway\n\tPrior to 5.36.00.16 or later",
+        "Prior to 5.36.00.16 or later",
+        "Secure Connect Gateway - Virtual Edition\n\tPrior to 5.36.00.16 or later",
+        "Prior to 5.36.00.16 or later"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
