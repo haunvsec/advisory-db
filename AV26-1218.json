@@ -1,0 +1,20 @@
+{
+    "id": "apache-struts-security-advisory-av26-1218",
+    "title": "Apache Struts security advisory (AV26-1218)",
+    "public_time": "2026-12-01T19:25:52Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/apache-struts-security-advisory-av26-1218",
+    "advisory_id": "AV26-1218",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "Apache Struts\n\tPrior to or equal to 2.5.33\nPrior to or equal to 6.12.0\nPrior to or equal to 7.4.0",
+        "Prior to or equal to 2.5.33",
+        "Prior to or equal to 6.12.0",
+        "Prior to or equal to 7.4.0"
+    ],
+    "cves": [
+        "CVE-2026-133637"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
