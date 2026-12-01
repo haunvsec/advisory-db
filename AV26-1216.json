@@ -1,0 +1,22 @@
+{
+    "id": "control-systems-codesys-security-advisory-av26-1216",
+    "title": "[Control systems] Codesys security advisory (AV26-1216)",
+    "public_time": "2026-12-01T16:51:00Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-codesys-security-advisory-av26-1216",
+    "advisory_id": "AV26-1216",
+    "type": "advisory",
+    "description": "As of November 30, 2026, Codesys is affected by vulnerabilities in the following products:",
+    "products": [
+        "CODESYS Control RTE (SL)\n\tPrior to 3.5.22.50",
+        "Prior to 3.5.22.50",
+        "CODESYS Control RTE (for Beckhoff CX) SL\n\tPrior to 3.5.22.50",
+        "Prior to 3.5.22.50",
+        "Linux/QNX platform adaptation layer\n\tMultiple versions and platforms",
+        "Multiple versions and platforms",
+        "CODESYS Control\n\tMultiple versions and platforms",
+        "Multiple versions and platforms"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
