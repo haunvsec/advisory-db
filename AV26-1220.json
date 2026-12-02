@@ -1,0 +1,16 @@
+{
+    "id": "hpe-security-advisory-av26-1220",
+    "title": "HPE security advisory (AV26-1220)",
+    "public_time": "2026-12-02T16:28:51Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1220",
+    "advisory_id": "AV26-1220",
+    "type": "advisory",
+    "description": "As of December 1, 2026, Hewlett Packard Enterprise (HPE) is affected by vulnerabilities in the following product:",
+    "products": [
+        "Central On-Premises (COP)\n\tPrior to or equal to 2.5.8.12",
+        "Prior to or equal to 2.5.8.12"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
