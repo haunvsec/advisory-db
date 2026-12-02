@@ -1,0 +1,18 @@
+{
+    "id": "django-security-advisory-av26-1219",
+    "title": "Django security advisory (AV26-1219)",
+    "public_time": "2026-12-02T15:36:41Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/django-security-advisory-av26-1219",
+    "advisory_id": "AV26-1219",
+    "type": "advisory",
+    "description": "As of December 2, 2026, Django is affected by vulnerabilities in the following product:",
+    "products": [
+        "Django\n\tPrior to 5.2.20\nPrior to 6.0.11\nPrior to 6.1.4",
+        "Prior to 5.2.20",
+        "Prior to 6.0.11",
+        "Prior to 6.1.4"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
