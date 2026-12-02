@@ -1,0 +1,18 @@
+{
+    "id": "watchguard-security-advisory-av26-1222",
+    "title": "WatchGuard security advisory (AV26-1222)",
+    "public_time": "2026-12-02T19:42:36Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1222",
+    "advisory_id": "AV26-1222",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "Endpoint Security\n\tPrior to 8.00.26.00013",
+        "Prior to 8.00.26.00013"
+    ],
+    "cves": [
+        "CVE-2026-138716"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
