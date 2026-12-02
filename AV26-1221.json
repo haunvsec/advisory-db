@@ -1,0 +1,16 @@
+{
+    "id": "control-systems-advantech-security-advisory-av26-1221",
+    "title": "[Control systems] Advantech security advisory (AV26-1221)",
+    "public_time": "2026-12-02T16:37:15Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-advantech-security-advisory-av26-1221",
+    "advisory_id": "AV26-1221",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "WISE-6610\n\tPrior to v1.2.6",
+        "Prior to v1.2.6"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
