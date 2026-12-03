@@ -1,0 +1,18 @@
+{
+    "id": "jetbrains-security-advisory-av26-1224",
+    "title": "JetBrains security advisory (AV26-1224)",
+    "public_time": "2026-12-03T15:01:38Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
+    "advisory_id": "AV26-1224",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "TeamCity\n\tPrior to 2026.3\nPrior to 2026.2.3\nPrior to 2026.1.7",
+        "Prior to 2026.3",
+        "Prior to 2026.2.3",
+        "Prior to 2026.1.7"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
