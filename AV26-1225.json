@@ -1,0 +1,18 @@
+{
+    "id": "opentext-security-advisory-av26-1225",
+    "title": "OpenText security advisory (AV26-1225)",
+    "public_time": "2026-12-03T15:47:18Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/opentext-security-advisory-av26-1225",
+    "advisory_id": "AV26-1225",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "Operations Agent\n\tVersion OA 12.30 Prior to CHF_OA_251126",
+        "Version OA 12.30 Prior to CHF_OA_251126"
+    ],
+    "cves": [
+        "CVE-2026-125924"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
