@@ -1,0 +1,16 @@
+{
+    "id": "fortra-security-advisory-av26-1228",
+    "title": "Fortra security advisory (AV26-1228)",
+    "public_time": "2026-12-03T20:09:41Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228",
+    "advisory_id": "AV26-1228",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "GoAnywhere MFT\n\tPrior to 7.10.3",
+        "Prior to 7.10.3"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
