@@ -1,0 +1,16 @@
+{
+    "id": "google-security-advisory-av26-1231",
+    "title": "Google security advisory (AV26-1231)",
+    "public_time": "2026-12-04T15:18:38Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231",
+    "advisory_id": "AV26-1231",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "Stable Channel Chrome for Desktop\n\t\nVersions prior to 158.0.8127.107/.108 (Windows/Mac), and 158.0.8127.107 (Linux)",
+        "Versions prior to 158.0.8127.107/.108 (Windows/Mac), and 158.0.8127.107 (Linux)"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
