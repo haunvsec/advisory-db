@@ -1,0 +1,22 @@
+{
+    "id": "acronis-security-advisory-av26-1230",
+    "title": "Acronis security advisory (AV26-1230)",
+    "public_time": "2026-12-04T14:59:35Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1230",
+    "advisory_id": "AV26-1230",
+    "type": "advisory",
+    "description": "As of December 3, 2026, Acronis is affected by vulnerabilities in the following products:",
+    "products": [
+        "Acronis Backup plugin for cPanel & WHM (Linux)\n\t\nPrior to 1.9.3.1031\nVersion 1.9.4",
+        "Prior to 1.9.3.1031",
+        "Version 1.9.4",
+        "Acronis Backup extension for Plesk (Linux)\n\t\nPrior to 1.8.12.659",
+        "Prior to 1.8.12.659"
+    ],
+    "cves": [
+        "CVE-2026-87887",
+        "CVE-2026-87887"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
