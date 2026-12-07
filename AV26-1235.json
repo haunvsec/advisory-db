@@ -1,0 +1,20 @@
+{
+    "id": "red-hat-security-advisory-av26-1235",
+    "title": "Red Hat security advisory (AV26-1235)",
+    "public_time": "2026-12-07T17:01:46Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235",
+    "advisory_id": "AV26-1235",
+    "type": "advisory",
+    "description": "As of December 4, 2026, Red Hat is affected by vulnerabilities in the following products:",
+    "products": [
+        "Red Hat Enterprise Linux 10 / 8 / 9\n\t\nAll versions",
+        "All versions",
+        "Red Hat Hardened Images\n\t\nAll versions",
+        "All versions",
+        "Red Hat OpenShift Container Platform 4 / 5\n\t\nAll versions",
+        "All versions"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
