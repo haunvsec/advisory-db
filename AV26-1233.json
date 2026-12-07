@@ -1,0 +1,16 @@
+{
+    "id": "dell-security-advisory-av26-1233",
+    "title": "Dell security advisory (AV26-1233)",
+    "public_time": "2026-12-07T16:45:48Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1233",
+    "advisory_id": "AV26-1233",
+    "type": "advisory",
+    "description": "As of December 5, 2026, Dell is affected by vulnerabilities in the following product:",
+    "products": [
+        "Secure Connect Gateway - Virtual Edition\n\t\nPrior to 5.36.00.16",
+        "Prior to 5.36.00.16"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
