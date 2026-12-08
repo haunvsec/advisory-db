@@ -1,0 +1,15 @@
+{
+    "id": "android-security-advisory-december-2026-monthly-rollup-av26-1240",
+    "title": "Android security advisory \u2013 December 2026 monthly rollup (AV26-1240)",
+    "public_time": "2026-12-08T18:22:55Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/android-security-advisory-december-2026-monthly-rollup-av26-1240",
+    "advisory_id": "AV26-1240",
+    "type": "advisory",
+    "description": "As of December 7, 2026, Android published a security bulletin to address vulnerabilities affecting Android devices.",
+    "products": [
+        "Android Security Bulletin December 2026"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": ""
+}
