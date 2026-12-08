@@ -1,0 +1,15 @@
+{
+    "id": "qualcomm-security-advisory-av26-1241",
+    "title": "Qualcomm security advisory (AV26-1241)",
+    "public_time": "2026-12-08T18:52:22Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/qualcomm-security-advisory-av26-1241",
+    "advisory_id": "AV26-1241",
+    "type": "advisory",
+    "description": "As of December 8, 2026, Qualcomm published a security bulletin to address vulnerabilities affecting Qualcomm products.",
+    "products": [
+        "December 2026 Security Bulletin"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": ""
+}
