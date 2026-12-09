@@ -1,0 +1,16 @@
+{
+    "id": "fortra-security-advisory-av26-1251",
+    "title": "Fortra security advisory (AV26-1251)",
+    "public_time": "2026-12-09T19:24:36Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251",
+    "advisory_id": "AV26-1251",
+    "type": "advisory",
+    "description": "As of December 8, 2026, Fortra is affected by vulnerabilities in the following product:",
+    "products": [
+        "DCS for Windows\n\t\nPrior to 7.1",
+        "Prior to 7.1"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
