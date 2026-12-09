@@ -1,0 +1,20 @@
+{
+    "id": "watchguard-security-advisory-av26-1244",
+    "title": "WatchGuard security advisory (AV26-1244)",
+    "public_time": "2026-12-09T18:32:23Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244",
+    "advisory_id": "AV26-1244",
+    "type": "advisory",
+    "description": "As of December 8, 2026, WatchGuard is affected by vulnerabilities in the following products:",
+    "products": [
+        "Fireware OS\n\t\nPrior to 12.12.5\nPrior to 12.5.23\nPrior to 2026.5",
+        "Prior to 12.12.5",
+        "Prior to 12.5.23",
+        "Prior to 2026.5",
+        "WatchGuard System Manager\n\t\nPrior to 2026.5",
+        "Prior to 2026.5"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
