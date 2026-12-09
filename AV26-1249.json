@@ -1,0 +1,28 @@
+{
+    "id": "f5-security-advisory-av26-1249",
+    "title": "F5 security advisory (AV26-1249)",
+    "public_time": "2026-12-09T19:06:39Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249",
+    "advisory_id": "AV26-1249",
+    "type": "advisory",
+    "description": "As of December 9, 2026, F5 is affected by vulnerabilities in the following products:",
+    "products": [
+        "BIG-IP\n\t\nPrior to 21.1.0.4.0.48.3-EHF",
+        "Prior to 21.1.0.4.0.48.3-EHF",
+        "BIG-IP APM\n\t\nMultiple versions",
+        "Multiple versions",
+        "NGINX Gateway Fabric\n\t\nPrior to 2.9.2",
+        "Prior to 2.9.2",
+        "F5 AI Guardrails and Red Team\n\t\nPrior to 10.160.5.1",
+        "Prior to 10.160.5.1"
+    ],
+    "cves": [
+        "CVE-2026-144435",
+        "CVE-2026-145717",
+        "CVE-2026-129557",
+        "CVE-2026-145717",
+        "CVE-2026-144435"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
