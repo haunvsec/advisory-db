@@ -1,0 +1,19 @@
+{
+    "id": "mongodb-security-advisory-av26-1245",
+    "title": "MongoDB security advisory (AV26-1245)",
+    "public_time": "2026-12-09T18:39:48Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245",
+    "advisory_id": "AV26-1245",
+    "type": "advisory",
+    "description": "As of December 8, 2026, MongoDB is affected by vulnerabilities in the following product:",
+    "products": [
+        "MongoDB Server\n\t\nPrior to 7.0.50\nPrior to 8.0.40\nPrior to 8.3.18\nPrior to 9.0.9",
+        "Prior to 7.0.50",
+        "Prior to 8.0.40",
+        "Prior to 8.3.18",
+        "Prior to 9.0.9"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
