@@ -1,0 +1,36 @@
+{
+    "id": "citrix-security-advisory-av26-1257",
+    "title": "Citrix security advisory (AV26-1257)",
+    "public_time": "2026-12-10T15:16:55Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257",
+    "advisory_id": "AV26-1257",
+    "type": "advisory",
+    "description": "As of December 10, 2026, Citrix is affected by vulnerabilities in the following products:",
+    "products": [
+        "Citrix EPA Clients for Linux\n\t\nPrior to 26.12.2",
+        "Prior to 26.12.2",
+        "NetScaler ADC and NetScaler Gateway\n\t\nPrior to 13.1-64.43\nPrior to 14.1-73.64",
+        "Prior to 13.1-64.43",
+        "Prior to 14.1-73.64",
+        "NetScaler ADC FIPS\n\t\nPrior to 14.1-73.64 FIPS\nPrior to 13.1-37.296 FIPS & NDcPP",
+        "Prior to 14.1-73.64 FIPS",
+        "Prior to 13.1-37.296 FIPS & NDcPP",
+        "NetScaler SVM\n\t\nPrior to 13.1-64.43\nPrior to 14.1-73.64",
+        "Prior to 13.1-64.43",
+        "Prior to 14.1-73.64",
+        "NetScaler Console\n\t\nPrior to 14.1-74.36",
+        "Prior to 14.1-74.36",
+        "Secure Access Client for Linux\n\t\nPrior to 26.12.1",
+        "Prior to 26.12.1",
+        "Secure Access Client for Windows\n\t\nPrior to 26.12.1.5",
+        "Prior to 26.12.1.5"
+    ],
+    "cves": [
+        "CVE-2026-141122",
+        "CVE-2026-141123",
+        "CVE-2026-146641",
+        "CVE-2026-146640"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
