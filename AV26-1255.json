@@ -1,0 +1,18 @@
+{
+    "id": "apache-security-advisory-av26-1255",
+    "title": "Apache security advisory (AV26-1255)",
+    "public_time": "2026-12-10T14:45:39Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255",
+    "advisory_id": "AV26-1255",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "Apache HTTP Server\n\t\nPrior to or equal to 2.4.72",
+        "Prior to or equal to 2.4.72"
+    ],
+    "cves": [
+        "CVE-2026-137827"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
