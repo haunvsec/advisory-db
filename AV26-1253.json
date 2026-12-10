@@ -1,0 +1,34 @@
+{
+    "id": "palo-alto-networks-security-advisory-av26-1253",
+    "title": "Palo Alto Networks security advisory (AV26-1253)",
+    "public_time": "2026-12-10T14:21:45Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253",
+    "advisory_id": "AV26-1253",
+    "type": "advisory",
+    "description": "As of December 9, 2026, Palo Alto Networks is affected by vulnerabilities in the following products:",
+    "products": [
+        "PAN-OS 12.2\n\t\nPrior to 12.2.4-h5",
+        "Prior to 12.2.4-h5",
+        "PAN-OS 12.1\n\t\nMultiple versions",
+        "Multiple versions",
+        "PAN-OS 11.2\n\t\nMultiple versions",
+        "Multiple versions",
+        "PAN-OS 11.1\n\t\nMultiple versions",
+        "Multiple versions",
+        "PAN-OS 10.2\n\t\nMultiple versions",
+        "Multiple versions",
+        "Prisma Access 12.1\n\t\nPrior to 12.1.10-h7*",
+        "Prior to 12.1.10-h7*",
+        "Prisma Access 11.2\n\t\nPrior to 11.2.7-h26*",
+        "Prior to 11.2.7-h26*",
+        "Prisma Access 10.2\n\t\nPrior to 10.2.10-h46*",
+        "Prior to 10.2.10-h46*"
+    ],
+    "cves": [
+        "CVE-2026-0342",
+        "CVE-2026-0342",
+        "CVE-2026-0343"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
