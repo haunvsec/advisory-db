@@ -1,0 +1,19 @@
+{
+    "id": "solarwinds-security-advisory-av26-1259",
+    "title": "SolarWinds security advisory (AV26-1259)",
+    "public_time": "2026-12-10T19:35:10Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259",
+    "advisory_id": "AV26-1259",
+    "type": "advisory",
+    "description": "As of December 10, 2026, SolarWinds is affected by vulnerabilities in the following product:",
+    "products": [
+        "Web Help Desk\n\t\nPrior to or equal to 2026.2.1",
+        "Prior to or equal to 2026.2.1"
+    ],
+    "cves": [
+        "CVE-2026-28333",
+        "CVE-2026-127238"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
