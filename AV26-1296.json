@@ -1,0 +1,18 @@
+{
+    "id": "webmin-security-advisory-av26-1296",
+    "title": "Webmin security advisory (AV26-1296)",
+    "public_time": "2026-12-22T19:38:44Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296",
+    "advisory_id": "AV26-1296",
+    "type": "advisory",
+    "description": "As of December 21, 2026, webmin is affected by a vulnerability in the following products:",
+    "products": [
+        "webmin\n\t\nPrior to or equal to 2.680",
+        "Prior to or equal to 2.680",
+        "Usermin\n\t\nPrior to or equal to 2.580",
+        "Prior to or equal to 2.580"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
