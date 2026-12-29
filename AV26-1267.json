@@ -1,0 +1,18 @@
+{
+    "id": "gitlab-security-advisory-av26-1267",
+    "title": "GitLab security advisory (AV26-1267)",
+    "public_time": "2026-12-15T16:09:22Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1267",
+    "advisory_id": "AV26-1267",
+    "type": "advisory",
+    "description": "As of December 15, 2026, GitLab is affected by vulnerabilities in the following products:",
+    "products": [
+        "GitLab Community Edition (CE) and Enterprise Edition (EE)\n\t\nPrior to 19.6.4\nPrior to 19.5.11\nPrior to 19.4.13",
+        "Prior to 19.6.4",
+        "Prior to 19.5.11",
+        "Prior to 19.4.13"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
