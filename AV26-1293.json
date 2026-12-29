@@ -1,0 +1,19 @@
+{
+    "id": "trellix-security-advisory-av26-1293",
+    "title": "Trellix security advisory (AV26-1293)",
+    "public_time": "2026-12-22T14:16:57Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+    "advisory_id": "AV26-1293",
+    "type": "advisory",
+    "description": "As of December 14, 2026, Trellix is affected by vulnerabilities in the following products:",
+    "products": [
+        "Trellix HX Primary\n\t\nPrior to 10.0.5\nPrior to 5.3.3",
+        "Prior to 10.0.5",
+        "Prior to 5.3.3",
+        "Trellix HX-DMZ\n\t\nPrior to 10.0.5",
+        "Prior to 10.0.5"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
