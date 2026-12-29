@@ -1,0 +1,20 @@
+{
+    "id": "php-security-advisory-av26-1278",
+    "title": "PHP security advisory (AV26-1278)",
+    "public_time": "2026-12-17T16:34:01Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1278",
+    "advisory_id": "AV26-1278",
+    "type": "advisory",
+    "description": "As of December 17, 2026, PHP is affected by vulnerabilities in the following product:",
+    "products": [
+        "PHP\n\t\nPrior to 8.2.37\nPrior to 8.3.38\nPrior to 8.4.29\nPrior to 8.5.14\nPrior to 8.6.1",
+        "Prior to 8.2.37",
+        "Prior to 8.3.38",
+        "Prior to 8.4.29",
+        "Prior to 8.5.14",
+        "Prior to 8.6.1"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
