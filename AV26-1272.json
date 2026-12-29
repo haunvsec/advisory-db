@@ -1,0 +1,20 @@
+{
+    "id": "jetbrains-security-advisory-av26-1272",
+    "title": "JetBrains security advisory (AV26-1272)",
+    "public_time": "2026-12-16T15:31:03Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1272",
+    "advisory_id": "AV26-1272",
+    "type": "advisory",
+    "description": "As of December 15, 2026, JetBrains is affected by vulnerabilities in the following products:",
+    "products": [
+        "Bazel plugin\n\t\nPrior to 2026.3.2",
+        "Prior to 2026.3.2",
+        "Exposed\n\t\nPrior to 1.6.2",
+        "Prior to 1.6.2",
+        "Hub\n\t\nPrior to 2026.3.2121",
+        "Prior to 2026.3.2121"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
