@@ -1,0 +1,17 @@
+{
+    "id": "nodejs-security-advisory-av26-1286",
+    "title": "Nodejs security advisory (AV26-1286)",
+    "public_time": "2026-12-18T13:56:34Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286",
+    "advisory_id": "AV26-1286",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "node.js\n\t\nPrior to v26.15.1\nPrior to 27.0.0-alpha.0.4.0",
+        "Prior to v26.15.1",
+        "Prior to 27.0.0-alpha.0.4.0"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
