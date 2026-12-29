@@ -1,0 +1,28 @@
+{
+    "id": "grafana-security-advisory-av26-1303",
+    "title": "Grafana security advisory (AV26-1303)",
+    "public_time": "2026-12-24T15:39:41Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303",
+    "advisory_id": "AV26-1303",
+    "type": "advisory",
+    "description": "As of December 22, 2026, Grafana is affected by vulnerabilities in the following products:",
+    "products": [
+        "Grafana Enterprise\n\t\nPrior to 12.4.18\nPrior to 13.0.16\nPrior to 13.1.13\nPrior to 13.2.9\nPrior to 13.3.4\nPrior to 13.4.1",
+        "Prior to 12.4.18",
+        "Prior to 13.0.16",
+        "Prior to 13.1.13",
+        "Prior to 13.2.9",
+        "Prior to 13.3.4",
+        "Prior to 13.4.1",
+        "Grafana OSS\n\t\nPrior to 12.4.18\nPrior to 13.0.16\nPrior to 13.1.13\nPrior to 13.2.9\nPrior to 13.3.4\nPrior to 13.4.1",
+        "Prior to 12.4.18",
+        "Prior to 13.0.16",
+        "Prior to 13.1.13",
+        "Prior to 13.2.9",
+        "Prior to 13.3.4",
+        "Prior to 13.4.1"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
