@@ -1,0 +1,16 @@
+{
+    "id": "sonicwall-security-advisory-av26-1277",
+    "title": "SonicWall security advisory (AV26-1277)",
+    "public_time": "2026-12-17T15:38:39Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277",
+    "advisory_id": "AV26-1277",
+    "type": "advisory",
+    "description": "As of December 16, 2026, SonicWall is affected by vulnerabilities in the following product:",
+    "products": [
+        "Email Security (ES Appliance 5000, 5050, 7000, 7050, 9000, VMWare and Hyper-V)\n\t\nPrior to 10.0.37.8833",
+        "Prior to 10.0.37.8833"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
