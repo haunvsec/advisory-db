@@ -1,0 +1,18 @@
+{
+    "id": "tenable-security-advisory-av26-1283",
+    "title": "Tenable security advisory (AV26-1283)",
+    "public_time": "2026-12-17T20:24:07Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283",
+    "advisory_id": "AV26-1283",
+    "type": "advisory",
+    "description": "As of December 17, 2026, Tenable is affected by vulnerabilities in the following product:",
+    "products": [
+        "Security Center\n\t\nPrior to 6.8.0\nPrior to 6.9.1\nPrior to 6.10.0",
+        "Prior to 6.8.0",
+        "Prior to 6.9.1",
+        "Prior to 6.10.0"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
