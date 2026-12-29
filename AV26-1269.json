@@ -1,0 +1,18 @@
+{
+    "id": "solarwinds-security-advisory-av26-1269",
+    "title": "SolarWinds security advisory (AV26-1269)",
+    "public_time": "2026-12-16T14:55:15Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269",
+    "advisory_id": "AV26-1269",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "SolarWinds Observability\n\t\nPrior to or equal to 5.3.0",
+        "Prior to or equal to 5.3.0"
+    ],
+    "cves": [
+        "CVE-2026-127241"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
