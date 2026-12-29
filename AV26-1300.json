@@ -1,0 +1,32 @@
+{
+    "id": "adobe-security-advisory-av26-1300",
+    "title": "Adobe security advisory (AV26-1300)",
+    "public_time": "2026-12-23T15:53:14Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
+    "advisory_id": "AV26-1300",
+    "type": "advisory",
+    "description": "As of December 22, 2026, Adobe is affected by a vulnerability in the following products:",
+    "products": [
+        "Adobe Experience Manager 6.5\n\t\nPrior to or equal to Service Pack 26 Hotfix for GRANITE-77606",
+        "Prior to or equal to Service Pack 26 Hotfix for GRANITE-77606",
+        "Adobe Experience Manager 6.5 LTS\n\t\nPrior to or equal to Service Pack 3 Hotfix for GRANITE-77606\nPrior to or equal to Service Pack 2 Hotfix for GRANITE-77606\nPrior to or equal to Service Pack 1 Hotfix for GRANITE-77606",
+        "Prior to or equal to Service Pack 3 Hotfix for GRANITE-77606",
+        "Prior to or equal to Service Pack 2 Hotfix for GRANITE-77606",
+        "Prior to or equal to Service Pack 1 Hotfix for GRANITE-77606",
+        "Adobe DNG Software Development Kit (SDK)\n\t\nPrior to or equal to 1.7.1 build 2835",
+        "Prior to or equal to 1.7.1 build 2835",
+        "AEM 6.5 LTS Forms OSGi\n\t\nPrior to or equal to LTS SP3 HF (AEMForms-6.1.298)",
+        "Prior to or equal to LTS SP3 HF (AEMForms-6.1.298)",
+        "AEM 6.5 Forms OSGi\n\t\nPrior to or equal to 6.5.26.0",
+        "Prior to or equal to 6.5.26.0",
+        "AEM Forms Cloud Service\n\t\nPrior to or equal to 2026.10.0",
+        "Prior to or equal to 2026.10.0",
+        "Adobe Photoshop 2027\n\t\nPrior to or equal to 28.1",
+        "Prior to or equal to 28.1",
+        "Adobe Photoshop 2026\n\t\nPrior to or equal to 27.11.2",
+        "Prior to or equal to 27.11.2"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
