@@ -1,0 +1,20 @@
+{
+    "id": "barracuda-security-advisory-av26-1275",
+    "title": "Barracuda security advisory (AV26-1275) \u2013 Update 1",
+    "public_time": "2026-12-17T15:15:38Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275",
+    "advisory_id": "AV26-1275",
+    "type": "advisory",
+    "description": "On December 17, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-151754 to their Known Exploited Vulnerabilities (KEV) Catalog.",
+    "products": [
+        "Email Security Gateway (ESG)\n\t\nPrior to 9.4.0.033",
+        "Prior to 9.4.0.033"
+    ],
+    "cves": [
+        "CVE-2026-151754",
+        "CVE-2026-151754",
+        "CVE-2026-151754"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
