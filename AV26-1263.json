@@ -1,0 +1,16 @@
+{
+    "id": "dell-security-advisory-av26-1263",
+    "title": "Dell security advisory (AV26-1263)",
+    "public_time": "2026-12-14T13:18:46Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1263",
+    "advisory_id": "AV26-1263",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "Container Storage Modules\n\t\nPrior to 1.18.0 or later",
+        "Prior to 1.18.0 or later"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
