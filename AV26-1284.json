@@ -1,0 +1,20 @@
+{
+    "id": "progress-security-advisory-av26-1284",
+    "title": "Progress security advisory (AV26-1284)",
+    "public_time": "2026-12-18T13:17:59Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1284",
+    "advisory_id": "AV26-1284",
+    "type": "advisory",
+    "description": "As of December 18, 2026, Progress Software is affected by vulnerabilities in the following product:",
+    "products": [
+        "Flowmon\n\t\nPrior to 12.5.12\nPrior to 13.0.17\nPrior to 13.1.6",
+        "Prior to 12.5.12",
+        "Prior to 13.0.17",
+        "Prior to 13.1.6"
+    ],
+    "cves": [
+        "CVE-2026-142106"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
