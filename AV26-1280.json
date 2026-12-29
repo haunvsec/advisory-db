@@ -1,0 +1,16 @@
+{
+    "id": "apache-software-foundation-security-advisory-av26-1280",
+    "title": "Apache Software Foundation security advisory (AV26-1280)",
+    "public_time": "2026-12-17T19:27:51Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280",
+    "advisory_id": "AV26-1280",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "Apache Traffic Server\n\t\nPrior to or equal to 10.2.1",
+        "Prior to or equal to 10.2.1"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
