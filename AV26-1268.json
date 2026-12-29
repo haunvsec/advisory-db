@@ -1,0 +1,16 @@
+{
+    "id": "mozilla-security-advisory-av26-1268",
+    "title": "Mozilla security advisory (AV26-1268)",
+    "public_time": "2026-12-15T18:47:12Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/mozilla-security-advisory-av26-1268",
+    "advisory_id": "AV26-1268",
+    "type": "advisory",
+    "description": "Security Vulnerabilities fixed in Firefox 162.0.1  Mozilla",
+    "products": [
+        "Firefox\n\t\nPrior to 162.0.1",
+        "Prior to 162.0.1"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
