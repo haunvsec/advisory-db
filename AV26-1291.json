@@ -1,0 +1,24 @@
+{
+    "id": "red-hat-security-advisory-av26-1291",
+    "title": "Red Hat security advisory (AV26-1291)",
+    "public_time": "2026-12-21T14:37:35Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291",
+    "advisory_id": "AV26-1291",
+    "type": "advisory",
+    "description": "As of December 18, 2026, Red Hat is affected by vulnerabilities in the following products:",
+    "products": [
+        "AWS Load Balancer Operator\n\t\nAll versions",
+        "All versions",
+        "Migration Toolkit for Virtualization 2.12\n\t\nVersion 1797503523",
+        "Version 1797503523",
+        "Migration Toolkit for Virtualization 5.0\n\t\nVersion 1797360215",
+        "Version 1797360215",
+        "Red Hat Certificate System 10 / 11 / 9 / 10 / 6 / 7 / 8\n\t\nAll versions",
+        "All versions",
+        "bpfman Operator\n\t\nAll versions",
+        "All versions"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
