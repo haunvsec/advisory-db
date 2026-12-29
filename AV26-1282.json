@@ -1,0 +1,16 @@
+{
+    "id": "zimbra-security-advisory-av26-1282",
+    "title": "Zimbra security advisory (AV26-1282)",
+    "public_time": "2026-12-17T20:14:29Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282",
+    "advisory_id": "AV26-1282",
+    "type": "advisory",
+    "description": "As of December 3, 2026, Zimbra is affected by vulnerabilities in the following product:",
+    "products": [
+        "Zimbra Collaboration Suite (ZCS)\n\t\nPrior to or equal to 10.1.23 (Daffodil)",
+        "Prior to or equal to 10.1.23 (Daffodil)"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
