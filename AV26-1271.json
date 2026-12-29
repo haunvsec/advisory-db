@@ -1,0 +1,16 @@
+{
+    "id": "google-security-advisory-av26-1271",
+    "title": "Google security advisory (AV26-1271)",
+    "public_time": "2026-12-16T15:14:30Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1271",
+    "advisory_id": "AV26-1271",
+    "type": "advisory",
+    "description": "As of December 15, 2026, Google is affected by vulnerabilities in the following product:",
+    "products": [
+        "Stable Channel Chrome for Desktop\n\t\nPrior to 159.0.8154.107/.108 (Windows/Mac), and 159.0.8154.107 (Linux)",
+        "Prior to 159.0.8154.107/.108 (Windows/Mac), and 159.0.8154.107 (Linux)"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
