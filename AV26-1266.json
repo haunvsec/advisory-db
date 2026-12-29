@@ -1,0 +1,33 @@
+{
+    "id": "apple-security-advisory-av26-1266",
+    "title": "Apple security advisory (AV26-1266)",
+    "public_time": "2026-12-15T15:55:37Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1266",
+    "advisory_id": "AV26-1266",
+    "type": "advisory",
+    "description": "As of December 14, 2026, Apple is affected by vulnerabilities in the following products:",
+    "products": [
+        "iOS and iPadOS\n\t\nPrior to 26.7.4\nPrior to 27.3",
+        "Prior to 26.7.4",
+        "Prior to 27.3",
+        "MacOS Golden Gate\n\t\nPrior to 27.3",
+        "Prior to 27.3",
+        "MacOS Tahoe\n\t\nPrior to 26.7.4",
+        "Prior to 26.7.4",
+        "MacOS Sequoia\n\t\nPrior to 15.8.4",
+        "Prior to 15.8.4",
+        "Safari\n\t\nPrior to 27.3",
+        "Prior to 27.3",
+        "tvOS\n\t\nPrior to 27.3",
+        "Prior to 27.3",
+        "visionOS\n\t\nPrior to 27.3",
+        "Prior to 27.3",
+        "watchOS\n\t\nPrior to 27.3",
+        "Prior to 27.3",
+        "XcodeOS\n\t\nPrior to 27.3",
+        "Prior to 27.3"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
