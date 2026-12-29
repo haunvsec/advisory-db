@@ -1,0 +1,18 @@
+{
+    "id": "hpe-security-advisory-av26-1298",
+    "title": "HPE security advisory (AV26-1298)",
+    "public_time": "2026-12-23T15:30:27Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1298",
+    "advisory_id": "AV26-1298",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "HPE Integrated Lights-Out\n\t\nPrior to or equal to 1.25.02\nPrior to or equal to 1.79\nPrior to or equal to 3.22",
+        "Prior to or equal to 1.25.02",
+        "Prior to or equal to 1.79",
+        "Prior to or equal to 3.22"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
