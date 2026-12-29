@@ -1,0 +1,26 @@
+{
+    "id": "teamviewer-security-advisory-av26-1297",
+    "title": "TeamViewer security advisory (AV26-1297)",
+    "public_time": "2026-12-23T12:58:44Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1297",
+    "advisory_id": "AV26-1297",
+    "type": "advisory",
+    "description": "As of December 22, 2026, TeamViewer is affected by vulnerabilities in the following products:",
+    "products": [
+        "TeamViewer Full Client (Linux)\n\t\nPrior to 15.85.6\nPrior to 14.7.48901\nPrior to 13.2.154041",
+        "Prior to 15.85.6",
+        "Prior to 14.7.48901",
+        "Prior to 13.2.154041",
+        "TeamViewer Host (Linux)\n\t\nPrior to 15.85.6\nPrior to 14.7.48901\nPrior to 13.2.154041",
+        "Prior to 15.85.6",
+        "Prior to 14.7.48901",
+        "Prior to 13.2.154041",
+        "TeamViewer Full Client (Windows)\n\t\nPrior to 15.64.14",
+        "Prior to 15.64.14",
+        "TeamViewer Host (Windows)\n\t\nPrior to 15.64.14",
+        "Prior to 15.64.14"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
