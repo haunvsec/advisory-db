@@ -1,0 +1,16 @@
+{
+    "id": "postgresql-security-advisory-av26-1262",
+    "title": "PostgreSQL security advisory (AV26-1262)",
+    "public_time": "2026-12-11T20:19:21Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262",
+    "advisory_id": "AV26-1262",
+    "type": "advisory",
+    "description": "As of December 10, 2026, pgadmin.org is affected by vulnerabilities in the following product:",
+    "products": [
+        "pgAdmin 4\n\t\nPrior to 9.20",
+        "Prior to 9.20"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
