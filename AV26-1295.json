@@ -1,0 +1,22 @@
+{
+    "id": "samba-security-advisory-av26-1295",
+    "title": "Samba security advisory (AV26-1295)",
+    "public_time": "2026-12-22T16:30:17Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295",
+    "advisory_id": "AV26-1295",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "Samba\n\t\nPrior to 4.25.4\nPrior to 4.24.11\nPrior to 4.23.15\nPrior to 4.22",
+        "Prior to 4.25.4",
+        "Prior to 4.24.11",
+        "Prior to 4.23.15",
+        "Prior to 4.22"
+    ],
+    "cves": [
+        "CVE-2026-125632",
+        "CVE-2026-125632"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
