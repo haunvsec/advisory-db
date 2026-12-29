@@ -1,0 +1,19 @@
+{
+    "id": "mongodb-security-advisory-av26-1301",
+    "title": "MongoDB security advisory (AV26-1301)",
+    "public_time": "2026-12-23T19:33:12Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
+    "advisory_id": "AV26-1301",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "Ops Manager\n\t\nPrior to or equal to 8.0.29\nPrior to or equal to 9.0.3",
+        "Prior to or equal to 8.0.29",
+        "Prior to or equal to 9.0.3"
+    ],
+    "cves": [
+        "CVE-2026-155101"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
