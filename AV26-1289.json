@@ -1,0 +1,16 @@
+{
+    "id": "sonicwall-security-advisory-av26-1289",
+    "title": "SonicWall security advisory (AV26-1289)",
+    "public_time": "2026-12-18T19:01:14Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
+    "advisory_id": "AV26-1289",
+    "type": "advisory",
+    "description": "As of December 17, 2026, SonicWall is affected by vulnerabilities in the following product:",
+    "products": [
+        "SMA1000 Models (6210, 7210, 8200v)\n\t\nPrior to 12.4.3-04052 (platform-hotfix)",
+        "Prior to 12.4.3-04052 (platform-hotfix)"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
