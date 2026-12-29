@@ -1,0 +1,23 @@
+{
+    "id": "drupal-security-advisory-av26-1276",
+    "title": "Drupal security advisory (AV26-1276) \u2013 Update 1",
+    "public_time": "2026-12-17T18:46:57Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276",
+    "advisory_id": "AV26-1276",
+    "type": "advisory",
+    "description": "Update 1\nOn December 17, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-154269 to their Known Exploited Vulnerabilities (KEV) Catalog.",
+    "products": [
+        "Drupal core\n\t\nPrior to 10.6.24\nPrior to 11.4.15\nPrior to 11.5.1\nPrior to 12.0.1",
+        "Prior to 10.6.24",
+        "Prior to 11.4.15",
+        "Prior to 11.5.1",
+        "Prior to 12.0.1"
+    ],
+    "cves": [
+        "CVE-2026-154269",
+        "CVE-2026-154269",
+        "CVE-2026-154269"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
