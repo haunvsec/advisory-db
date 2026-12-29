@@ -1,0 +1,17 @@
+{
+    "id": "progress-security-advisory-av26-1265",
+    "title": "Progress security advisory (AV26-1265)",
+    "public_time": "2026-12-14T18:21:14Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265",
+    "advisory_id": "AV26-1265",
+    "type": "advisory",
+    "description": "As of December 14, 2026, Progress is affected by vulnerabilities in the following product:",
+    "products": [
+        "ShareFile Storage Zones Controller\n\t\nPrior to or equal to v5.12.8\nPrior to or equal to v6.1.x",
+        "Prior to or equal to v5.12.8",
+        "Prior to or equal to v6.1.x"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
