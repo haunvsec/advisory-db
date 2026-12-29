@@ -1,0 +1,20 @@
+{
+    "id": "php-group-security-advisory-av26-1299",
+    "title": "PHP Group security advisory (AV26-1299)",
+    "public_time": "2026-12-23T15:40:47Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299",
+    "advisory_id": "AV26-1299",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "PHP\n\t\nPrior to 8.2.37\nPrior to 8.3.38\nPrior to 8.4.29\nPrior to 8.5.14\nPrior to 8.6.1",
+        "Prior to 8.2.37",
+        "Prior to 8.3.38",
+        "Prior to 8.4.29",
+        "Prior to 8.5.14",
+        "Prior to 8.6.1"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
