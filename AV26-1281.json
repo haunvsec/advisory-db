@@ -1,0 +1,23 @@
+{
+    "id": "acronis-security-advisory-av26-1281",
+    "title": "Acronis security advisory (AV26-1281) - Update 1",
+    "public_time": "2026-12-18T20:29:38Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
+    "advisory_id": "AV26-1281",
+    "type": "advisory",
+    "description": "As of December 17, 2026, Acronis is affected by vulnerabilities in the following product:",
+    "products": [
+        "Acronis Backup plugin for cPanel & WHM\n\t\nPrior to 1.9.3.1039",
+        "Prior to 1.9.3.1039"
+    ],
+    "cves": [
+        "CVE-2026-152070",
+        "CVE-2026-152079",
+        "CVE-2026-152070",
+        "CVE-2026-152079",
+        "CVE-2026-152070",
+        "CVE-2026-152079"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
