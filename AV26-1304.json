@@ -1,0 +1,16 @@
+{
+    "id": "ibm-security-advisory-av26-1304",
+    "title": "IBM security advisory (AV26-1304)",
+    "public_time": "2026-12-29T15:53:08Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1304",
+    "advisory_id": "AV26-1304",
+    "type": "advisory",
+    "description": "As of December 23, 2026, IBM is affected by vulnerabilities in the following product:",
+    "products": [
+        "IBM Cloud Pak for Data System (CPDS)\n\t\nPrior to or equal to 2.0.2.1-IF4",
+        "Prior to or equal to 2.0.2.1-IF4"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
