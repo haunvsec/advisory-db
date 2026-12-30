@@ -1,0 +1,16 @@
+{
+    "id": "dell-security-advisory-av26-1306",
+    "title": "Dell security advisory (AV26-1306)",
+    "public_time": "2026-12-29T16:14:00Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1306",
+    "advisory_id": "AV26-1306",
+    "type": "advisory",
+    "description": "As of December 24, 2026, Dell is affected by vulnerabilities in the following product:",
+    "products": [
+        "Dell System Update\n\t\nPrior to 2.3.0.2 or later",
+        "Prior to 2.3.0.2 or later"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
