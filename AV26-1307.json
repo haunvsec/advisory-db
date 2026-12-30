@@ -1,0 +1,19 @@
+{
+    "id": "control-systems-hitachi-security-advisory-av26-1307",
+    "title": "[Control systems] Hitachi security advisory (AV26-1307)",
+    "public_time": "2026-12-29T18:52:46Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307",
+    "advisory_id": "AV26-1307",
+    "type": "advisory",
+    "description": "",
+    "products": [
+        "HA Monitor Option\n\t\nPrior to 4.2.6\nPrior to 3.2.6",
+        "Prior to 4.2.6",
+        "Prior to 3.2.6"
+    ],
+    "cves": [
+        "CVE-2026-84726"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
