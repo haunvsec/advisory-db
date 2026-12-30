@@ -1,0 +1,20 @@
+{
+    "id": "papercut-security-advisory-av26-1305",
+    "title": "PaperCut security advisory (AV26-1305)",
+    "public_time": "2026-12-29T16:07:05Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+    "advisory_id": "AV26-1305",
+    "type": "advisory",
+    "description": "As of December 28, 2026, PaperCut is affected by vulnerabilities in the following products:",
+    "products": [
+        "PaperCut NG\n\t\nPrior to 26.0.8 (26.x)\nPrior to 25.0.15 (25.x)",
+        "Prior to 26.0.8 (26.x)",
+        "Prior to 25.0.15 (25.x)",
+        "PaperCut MF\n\t\nPrior to 26.0.8 (26.x)\nPrior to 25.0.15 (25.x)",
+        "Prior to 26.0.8 (26.x)",
+        "Prior to 25.0.15 (25.x)"
+    ],
+    "cves": [],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
