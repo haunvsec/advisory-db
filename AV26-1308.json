@@ -1,0 +1,19 @@
+{
+    "id": "halo-security-advisory-av26-1308",
+    "title": "Halo security advisory (AV26-1308)",
+    "public_time": "2026-12-30T12:44:27Z",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
+    "advisory_id": "AV26-1308",
+    "type": "advisory",
+    "description": "As of December 28, 2026, Halo is affected by vulnerabilities in the following product:",
+    "products": [
+        "HaloPSA\n\t\nPrior to 2.250.115\nPrior to 2.264.9",
+        "Prior to 2.250.115",
+        "Prior to 2.264.9"
+    ],
+    "cves": [
+        "CVE-2026-160777"
+    ],
+    "solution": "Review the references and apply the necessary updates.",
+    "references": []
+}
